@@ -37,15 +37,14 @@
 ---
 
 # Полезные ссылки
-
-- [Дипломы об образовании](https://docs.google.com/document/d/1ZEV71HGsEwvUySZXad9KSb34w8Vw0a9y_Kl9l6Wh5cY/edit?tab=t.0)  
-- [Сертификаты и курсы](https://docs.google.com/document/d/1fq7oAVgskCi7keaXzZxP3z3z9N8r8wNB2pSul3WoX5U/edit?tab=t.0)  
+  
+- [Сертификаты, курсы, дипломы](https://docs.google.com/document/d/1fq7oAVgskCi7keaXzZxP3z3z9N8r8wNB2pSul3WoX5U/edit?tab=t.0)  
 
 ---
 
 # Содержимое репозитория
 
-Здесь вы найдёте мои учебные и демонстрационные артефакты, доказывающие навыки ручного тестирования:
+Здесь вы найдёте мои учебные и демонстрационные артефакты:
 
 https://github.com/Ya-Valeriy/system-analytics-diagrams
  - Моделирование бизнес-процессов (BPMN), архитектуры микросервисов (UML) и структуры БД (ERD) для логистических и e-commerce платформ.
